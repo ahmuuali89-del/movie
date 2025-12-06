@@ -1,0 +1,318 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Sen:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css">
+    <title>Movie Design</title>
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="logo-container">
+                <a href="#" class="logo">flakes</a>
+            </div>
+
+            <nav class="menu-container" aria-label="Main Movie Categories">
+                <ul class="menu-list">
+                    <li class="menu-list-item active" role="menuitem"><a href="#">Home</a></li>
+                    <li class="menu-list-item" role="menuitem"><a href="#">Movies</a></li>
+                    <li class="menu-list-item" role="menuitem"><a href="#">Series</a></li>
+                    <li class="menu-list-item" role="menuitem"><a href="#">Popular</a></li>
+                    <li class="menu-list-item" role="menuitem"><a href="#">Trends</a></li>
+                </ul>
+            </nav>
+
+            <div class="profile-container">
+                <img class="profile-picture" src="img/profile.jpg" alt="User Profile Picture">
+                
+                <div class="profile-text-container" role="button" aria-haspopup="true" aria-expanded="false" tabindex="0">
+                    <span class="profile-text">Profile</span>
+                    <i class="fas fa-caret-down"></i>
+                </div>
+
+                <button class="toggle" aria-label="Toggle dark/light mode">
+                    <i class="fas fa-moon toggle-icon" aria-hidden="true"></i>
+                    <i class="fas fa-sun toggle-icon" aria-hidden="true"></i>
+                    <div class="toggle-ball"></div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <aside class="sidebar" role="complementary" aria-label="Quick Navigation Links">
+        <i class="left-menu-icon fas fa-search" role="button" aria-label="Search"></i>
+        <i class="left-menu-icon fas fa-home" role="button" aria-label="Home"></i>
+        <i class="left-menu-icon fas fa-users" role="button" aria-label="User Community"></i>
+        <i class="left-menu-icon fas fa-bookmark" role="button" aria-label="Bookmarks"></i>
+        <i class="left-menu-icon fas fa-tv" role="button" aria-label="TV Shows"></i>
+        <i class="left-menu-icon fas fa-hourglass-start" role="button" aria-label="Coming Soon"></i>
+        <i class="left-menu-icon fas fa-shopping-cart" role="button" aria-label="Store"></i>
+    </aside>
+
+    <main class="container">
+        <div class="content-container">
+            
+            <section class="featured-content"
+                style="background: linear-gradient(to bottom, rgba(0,0,0,0), #151515), url('img/f-1.jpg');"
+                aria-label="Featured Movie: Title of the featured movie">
+                <img src="./img/Screenshot (1).png" alt="">
+                <p class="featured-desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iusto illo dolor
+                    deserunt nam assumenda ipsa eligendi dolore, ipsum id fugiat quo enim impedit, laboriosam omnis
+                    minima voluptatibus incidunt. Accusamus, provident.</p>
+                <button class="featured-button">WATCH</button>
+            </section>
+            
+            <section class="movie-list-container" aria-labelledby="movie-list-1-title">
+                <h2 class="movie-list-title" id="movie-list-1-title">NEW RELEASES</h2>
+                <div class="movie-list-wrapper">
+                    <div class="movie-list">
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/1.jpeg" alt="Movie Poster for Her"></a>
+                            <h3 class="movie-list-item-title">Her</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/2.jpeg" alt="Movie Poster for Star Wars"></a>
+                            <h3 class="movie-list-item-title">Star Wars</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/3.jpg" alt="Movie Poster for Storm"></a>
+                            <h3 class="movie-list-item-title">Storm</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/4.jpg" alt="Movie Poster for 1917"></a>
+                            <h3 class="movie-list-item-title">1917</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/5.jpg" alt="Movie Poster for Avengers"></a>
+                            <h3 class="movie-list-item-title">Avengers</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/6.jpg" alt="Movie Poster for Her"></a>
+                            <h3 class="movie-list-item-title">Her</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/7.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Movie 7</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                    </div>
+                    <button class="fas fa-chevron-right arrow" aria-label="Scroll right to see more new releases"></button>
+                </div>
+            </section>
+            
+            <section class="movie-list-container" aria-labelledby="movie-list-2-title">
+                <h2 class="movie-list-title" id="movie-list-2-title">TRENDING NOW</h2>
+                <div class="movie-list-wrapper">
+                    <div class="movie-list">
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/8.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Movie 8</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/9.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Movie 9</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/10.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Movie 10</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/11.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Movie 11</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/12.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Movie 12</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/1.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Movie 13</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/1.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Movie 14</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                    </div>
+                    <button class="fas fa-chevron-right arrow" aria-label="Scroll right to see more trending titles"></button>
+                </div>
+            </section>
+
+            <section class="featured-content"
+                style="background: linear-gradient(to bottom, rgba(0,0,0,0), #151515), url('img/f-2.jpg');"
+                aria-label="Featured Movie: Another Title">
+                <img class="featured-title" src="img/f-t-2.png" alt="Featured Movie Title">
+                <p class="featured-desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iusto illo dolor
+                    deserunt nam assumenda ipsa eligendi dolore, ipsum id fugiat quo enim impedit, laboriosam omnis
+                    minima voluptatibus incidunt. Accusamus, provident.</p>
+                <button class="featured-button">WATCH</button>
+            </section>
+            
+            <section class="movie-list-container" aria-labelledby="movie-list-3-title">
+                <h2 class="movie-list-title" id="movie-list-3-title">ACTION PACKED</h2>
+                <div class="movie-list-wrapper">
+                    <div class="movie-list">
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/1.jpeg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Action Movie 1</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/2.jpeg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Action Movie 2</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/15.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Action Movie 3</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/3.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Action Movie 4</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/4.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Action Movie 5</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/5.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Action Movie 6</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/1.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Action Movie 7</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                    </div>
+                    <button class="fas fa-chevron-right arrow" aria-label="Scroll right to see more action titles"></button>
+                </div>
+            </section>
+            
+            <section class="movie-list-container" aria-labelledby="movie-list-4-title">
+                <h2 class="movie-list-title" id="movie-list-4-title">POPULAR PICKS</h2>
+                <div class="movie-list-wrapper">
+                    <div class="movie-list">
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/17.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Popular Pick 1</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/18.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Popular Pick 2</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/19.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Popular Pick 3</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/7.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Popular Pick 4</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/1.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Popular Pick 5</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/1.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Popular Pick 6</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <a href="#"><img class="movie-list-item-img" src="img/1.jpg" alt="Movie Poster"></a>
+                            <h3 class="movie-list-item-title">Popular Pick 7</h3>
+                            <p class="movie-list-item-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. At
+                                hic fugit similique accusantium.</p>
+                            <button class="movie-list-item-button">Watch</button>
+                        </div>
+                    </div>
+                    <button class="fas fa-chevron-right arrow" aria-label="Scroll right to see more popular picks"></button>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
